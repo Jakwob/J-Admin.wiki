@@ -1,6 +1,7 @@
 **Here is a list of all administration commands.**
 
-* /adminlevel - set yourself to max admin level (Rcon only!).
+* /adminlevel - Set yourself to max admin level (Rcon only!).
+* /duty - Go into duty mode
 * /goto - Go to a players position.
 * /get - Teleport a player to your position.
 * /p2p - Teleport one player to another player.
